@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Resume screening</title>
+<link rel="stylesheet" href="/ui/styles.css">
+<main><form id="f"><h1>Resume screening</h1>
+<label for="jd">Job description</label><textarea id="jd" name="job_description" rows="12" required></textarea>
+<label for="r">Resumes (PDF, DOCX, TXT)</label><input id="r" name="resumes" type="file" multiple accept=".pdf,.docx,.txt" required>
+<label for="n">Shortlist size</label><input id="n" name="top_n" type="number" value="5" min="1" max="100">
+<button>Rank candidates</button></form>
+<section id="out" aria-live="polite"><p>Your ranked shortlist will appear here.</p></section></main>
+<script src="/ui/app.js"></script></html>
